@@ -4,6 +4,12 @@
 
 Painel pensado para celular, para acompanhar candidaturas a vagas e propostas de freela. Ele separa avanço, recusa e falta de retorno, em vez de tratar tudo como se fosse a mesma coisa. A demonstração usa **apenas dados fictícios** e não se conecta a plataformas de vagas nem a contas de e-mail.
 
+## Video demo
+
+[![Application Radar video demo cover. Built with AI using Dot.](media/Application_Radar_Cover_EN.jpg)](https://github.com/nexflowdx/application-radar/blob/main/media/Application_Radar_Demo_EN.mp4)
+
+[Watch the demo (31 seconds, English)](https://github.com/nexflowdx/application-radar/blob/main/media/Application_Radar_Demo_EN.mp4) · [Download MP4](https://github.com/nexflowdx/application-radar/raw/refs/heads/main/media/Application_Radar_Demo_EN.mp4)
+
 ## Como o projeto começou
 
 Eu queria agilizar minhas candidaturas e a busca por freelas sem perder de vista o que já tinha enviado. A ideia foi minha e eu usei IA com o **Dot** para construir a aplicação. Antes de escolher a stack ou pedir o painel, montei uma skill para organizar a rotina.

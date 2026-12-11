@@ -4,6 +4,12 @@
 
 A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. The demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
 
+## Video demo
+
+[![Application Radar video demo cover. Built with AI using Dot.](media/Application_Radar_Cover_EN.jpg)](https://github.com/nexflowdx/application-radar/blob/main/media/Application_Radar_Demo_EN.mp4)
+
+[Watch the demo (31 seconds, English)](https://github.com/nexflowdx/application-radar/blob/main/media/Application_Radar_Demo_EN.mp4) · [Download MP4](https://github.com/nexflowdx/application-radar/raw/refs/heads/main/media/Application_Radar_Demo_EN.mp4)
+
 ## How this project started
 
 I wanted to speed up my job applications and freelance search without losing track of what I had already sent. I came up with the idea and used AI through **Dot** to build the app. I started with a skill to define the workflow before choosing a stack or asking for a dashboard.
