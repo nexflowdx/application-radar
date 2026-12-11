@@ -14,6 +14,8 @@ A mobile-first dashboard for tracking job applications and freelance proposals. 
 
 I wanted to speed up my job applications and freelance search without losing track of what I had already sent. I came up with the idea and used AI through **Dot** to build the app. I started with a skill to define the workflow before choosing a stack or asking for a dashboard.
 
+Reading Chip Huyen’s [*AI Engineering: Building Applications with Foundation Models*](https://www.oreilly.com/library/view/ai-engineering/9781098166298/ch05.html) made a big difference in how I designed the skill. I used Chapter 5, “Prompt Engineering,” starting on page 211 of the [Brazilian edition](https://s3.novatec.com.br/sumarios/sumario-9788575229965.pdf#page=5), as a reference while drafting and refining the skill’s instructions.
+
 ### What I put in the skill
 
 1. **Where and when to look.** I planned three checks a day, at 9 a.m., 1 p.m., and 6 p.m. São Paulo time. The job search covered LinkedIn, Gupy, Remotar, and Himalayas. The freelance search covered 99Freelas, Upwork, Fiverr, and Workana.
