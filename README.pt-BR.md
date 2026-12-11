@@ -14,6 +14,8 @@ Painel pensado para celular, para acompanhar candidaturas a vagas e propostas de
 
 Eu queria agilizar minhas candidaturas e a busca por freelas sem perder de vista o que já tinha enviado. A ideia foi minha e eu usei IA com o **Dot** para construir a aplicação. Antes de escolher a stack ou pedir o painel, montei uma skill para organizar a rotina.
 
+A leitura de [*Engenharia de IA: Construindo aplicações com modelos de fundação*](https://novatec.com.br/livros/engenharia-de-ia/), da Chip Huyen, melhorou muito a forma como montei a skill. Consultei o [capítulo 5, “Engenharia de prompt”, a partir da página 211 da edição brasileira](https://s3.novatec.com.br/sumarios/sumario-9788575229965.pdf#page=5), para escrever e refinar as instruções da skill.
+
 ### O que planejei na skill
 
 1. **Onde e quando buscar.** Planejei três buscas por dia, às 9h, 13h e 18h, no horário de São Paulo. Para emprego: LinkedIn, Gupy, Remotar e Himalayas. Para freela: 99Freelas, Upwork, Fiverr e Workana.
