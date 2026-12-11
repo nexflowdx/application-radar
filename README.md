@@ -4,6 +4,23 @@
 
 A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. The demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
 
+## How this project started
+
+I wanted to speed up my job applications and freelance search without losing track of what I had already sent. I came up with the idea and used AI through **Dot** to build the app. I started with a skill to define the workflow before choosing a stack or asking for a dashboard.
+
+### What I put in the skill
+
+1. **Where and when to look.** I planned three checks a day, at 9 a.m., 1 p.m., and 6 p.m. São Paulo time. The job search covered LinkedIn, Gupy, Remotar, and Himalayas. The freelance search covered 99Freelas, Upwork, Fiverr, and Workana.
+2. **How to screen opportunities.** Check whether they're open, compare requirements with skills and experience I can actually show, verify pay and location when possible, and avoid duplicates. Keep anything unclear for review instead of guessing.
+3. **What to record.** Keep the source, submission, and each confirmed change of stage. Mark blocked or unverified platforms separately from those checked without results.
+4. **What to review weekly.** Compare responses and progress by platform, look at which skills clients are asking for, and pick one improvement to try the following week.
+
+The skill was a separate workflow. The open-source app does not run those searches or send applications.
+
+### From the skill to the first prototype
+
+I chose the mobile-first layout and React for the interface, with a Worker handling the API. I originally wanted PostgreSQL, but it wasn't available in the Dot setup I was using. I went with Cloudflare D1 instead, and the public demo also runs locally with SQLite. In about 10 minutes, I had a first working version and had tried it myself. I was happy with how it fit my actual routine. The public repo and documentation came later.
+
 ## Why a web dashboard?
 
 A spreadsheet is useful for auditing records and editing them in bulk. On a phone, switching tabs and filtering rows makes it harder to answer three basic questions: **What did I submit? What moved forward? Which platforms still need checking?** The dashboard puts those answers near the top. Date, opportunity type, source, and status filters keep the list and its metrics in sync. The timeline records events separately from the latest status.
