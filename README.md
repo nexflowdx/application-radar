@@ -1,5 +1,7 @@
 # Application Radar
 
+**English** · [Português (Brasil)](README.pt-BR.md)
+
 A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. The demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
 
 ## Why a web dashboard?
@@ -11,8 +13,8 @@ A spreadsheet is useful for auditing records and editing them in bulk. On a phon
 You need **Node.js 24 or newer** and npm.
 
 ```sh
-git clone https://github.com/nexflowdx/radar-de-candidaturas.git
-cd radar-de-candidaturas
+git clone https://github.com/nexflowdx/application-radar.git
+cd application-radar
 npm ci
 npm test
 npm start
