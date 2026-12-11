@@ -4,6 +4,23 @@
 
 Painel pensado para celular, para acompanhar candidaturas a vagas e propostas de freela. Ele separa avanço, recusa e falta de retorno, em vez de tratar tudo como se fosse a mesma coisa. A demonstração usa **apenas dados fictícios** e não se conecta a plataformas de vagas nem a contas de e-mail.
 
+## Como o projeto começou
+
+Eu queria agilizar minhas candidaturas e a busca por freelas sem perder de vista o que já tinha enviado. A ideia foi minha e eu usei IA com o **Dot** para construir a aplicação. Antes de escolher a stack ou pedir o painel, montei uma skill para organizar a rotina.
+
+### O que planejei na skill
+
+1. **Onde e quando buscar.** Planejei três buscas por dia, às 9h, 13h e 18h, no horário de São Paulo. Para emprego: LinkedIn, Gupy, Remotar e Himalayas. Para freela: 99Freelas, Upwork, Fiverr e Workana.
+2. **Como filtrar oportunidades.** Conferir se estão abertas, comparar os requisitos com o que eu realmente sei fazer, verificar remuneração e localização quando possível e evitar duplicatas. Se faltasse uma informação, deixar para revisar em vez de chutar.
+3. **O que registrar.** Guardar a origem, o envio e cada mudança de etapa confirmada. Separar plataformas bloqueadas ou não verificadas das que foram consultadas sem resultados.
+4. **O que olhar toda semana.** Comparar respostas e avanços por plataforma, ver o que os clientes mais pedem e escolher uma melhoria para testar na semana seguinte.
+
+A skill era uma rotina à parte. O app de código aberto não faz as buscas nem envia candidaturas.
+
+### Da skill ao primeiro protótipo
+
+Escolhi como queria ver o painel no celular, usei React na interface e deixei a API com um Worker. Minha primeira escolha para o banco era PostgreSQL, mas ele não estava disponível na configuração do Dot que eu usava. Optei pelo Cloudflare D1, com SQLite para rodar a versão pública localmente. Em cerca de 10 minutos, a primeira versão já estava funcionando e eu tinha testado. Gostei do resultado porque encaixou na minha rotina de verdade. O repositório público e a documentação vieram depois.
+
 ## Por que um painel web?
 
 A planilha é útil para conferir registros e editá-los em lote. No celular, porém, cruzar abas e filtrar linhas atrapalha três perguntas simples: **o que eu enviei, o que avançou e quais plataformas ainda preciso verificar?** O painel traz essas respostas para a primeira tela. Os filtros de período, tipo de oportunidade, origem e situação mantêm a lista, o histórico e os indicadores alinhados. O histórico de etapas fica separado da situação atual.
