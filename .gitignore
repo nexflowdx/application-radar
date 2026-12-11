@@ -1,7 +1,6 @@
-.radar-demo*.sqlite*
 node_modules/
 dist/
-.dev.vars*
 .env*
+.radar-demo*.sqlite**
 .wrangler/
 wrangler.jsonc

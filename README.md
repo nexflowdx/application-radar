@@ -1,0 +1,72 @@
+# Application Radar
+
+A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. The demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
+
+## Why a web dashboard?
+
+A spreadsheet is useful for auditing records and editing them in bulk. On a phone, switching tabs and filtering rows makes it harder to answer three basic questions: **What did I submit? What moved forward? Which platforms still need checking?** The dashboard puts those answers near the top. Date, opportunity type, source, and status filters keep the list and its metrics in sync. The timeline records events separately from the latest status.
+
+## Run the demo
+
+You need **Node.js 24 or newer** and npm.
+
+```sh
+git clone https://github.com/nexflowdx/radar-de-candidaturas.git
+cd radar-de-candidaturas
+npm ci
+npm test
+npm start
+```
+
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173). The local server listens only on loopback and stores the sample data in an ignored SQLite file. You do not need a Cloudflare account to run it.
+
+Try filtering by **Gupy** in the sample week. One application moved forward before it was rejected. Its latest status is **Rejected**, but its earlier progress is still visible in the timeline.
+
+## Architecture and trade-offs
+
+```mermaid
+flowchart LR
+    Browser["Browser · React"] -->|"GET /api/snapshot"| Worker["Worker · HTTP and data access"]
+    Worker -->|"Parameterized SQL · cloud"| D1["Cloudflare D1"]
+    Worker -->|"Same data contract · local"| SQLite["SQLite"]
+    Worker -->|"HTML, CSS, JS and icons"| Browser
+```
+
+| Decision | Why it fits | Trade-off |
+| --- | --- | --- |
+| **React and JavaScript** | Shared filter state drives the list, timeline, and metrics without reloading the page. | More tooling than plain HTML, but no client-side router is needed. |
+| **Mobile-first layout** | Key numbers appear first, with the list and coverage below. No wide spreadsheet to scroll sideways. | Good for monitoring, not bulk editing. |
+| **Cloudflare Worker** | Serves the app and keeps database access on the server. The browser never handles database credentials. | The demo does not include sign-in. Real records need access control before deployment. |
+| **D1 in the cloud, SQLite locally** | SQL models applications and events without running a separate PostgreSQL server. The local demo uses the same API shape. | The local adapter is not a substitute for testing a cloud deployment. A different backend could preserve the same API contract. |
+| **Application status and events are separate** | A rejection does not delete an earlier interview or other step forward. An automated acknowledgment is not progress. | The 14-day rate only compares submissions with a full 14-day observation window. |
+
+The **14-day advancement rate** is the share of eligible submissions that advanced or were accepted within 14 calendar days of submission. A submission is eligible only once 14 days have elapsed by the dashboard's reference date. A blocked or unchecked platform is not reported as having had zero opportunities.
+
+### Project layout
+
+- `app.jsx`, `app.css`: responsive interface and filters.
+- `model.mjs`, `model.test.mjs`: dashboard calculations and their tests.
+- `worker.mjs`: serves the frontend and the read-only JSON endpoint.
+- `schema.sql`: applications, events, platform coverage, and reporting settings.
+- `snapshot.json`: fictional demo records.
+- `local.mjs`: SQLite adapter for running the demo without Cloudflare.
+
+## Try the Cloudflare D1 setup
+
+Create a **demo database** in your Cloudflare account. Copy `wrangler.example.jsonc` to `wrangler.jsonc` and replace the placeholder database ID with your own. Build the app and apply the schema before starting the Worker locally:
+
+```sh
+npm run build
+npx wrangler d1 execute radar-demo --local --file=./schema.sql
+npx wrangler dev
+```
+
+For a hosted deployment, follow the [official Cloudflare D1 setup guide](https://developers.cloudflare.com/d1/get-started/). Use a separate demo database; do not point a public demo at a private database.
+
+## Scope and privacy
+
+The dashboard does not submit applications or proposals, scrape job boards, sync email, or edit records in the UI. The sample database is seeded on its first read. To reload an edited snapshot, start the demo with a fresh local database.
+
+Never commit credentials, résumés, or personal records. Before using real data, put both the site and API behind authentication and authorization.
+
+[MIT License](LICENSE).

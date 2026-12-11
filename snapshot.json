@@ -1,0 +1,139 @@
+{
+  "cutoff": "2026-10-26",
+  "window": {
+    "from": "2026-10-05",
+    "to": "2026-10-11"
+  },
+  "processes": [
+    {
+      "id": "demo-01",
+      "kind": "job",
+      "origin": "LinkedIn",
+      "portal": "Company careers site",
+      "company": "Sample Company A",
+      "title": "Junior Automation Developer",
+      "sent": "2026-10-05",
+      "state": "advanced"
+    },
+    {
+      "id": "demo-02",
+      "kind": "job",
+      "origin": "Gupy",
+      "portal": "Gupy",
+      "company": "Sample Company B",
+      "title": "Junior Python Developer",
+      "sent": "2026-10-06",
+      "state": "rejected"
+    },
+    {
+      "id": "demo-03",
+      "kind": "job",
+      "origin": "Remotar",
+      "portal": "Company careers site",
+      "company": "Sample Company C",
+      "title": "Junior Integration Analyst",
+      "sent": "2026-10-07",
+      "state": "awaiting-response"
+    },
+    {
+      "id": "demo-04",
+      "kind": "freelance",
+      "origin": "99Freelas",
+      "portal": "99Freelas",
+      "company": "Sample Client D",
+      "title": "Responsive layout fixes for a single page",
+      "sent": "2026-10-08",
+      "state": "accepted"
+    },
+    {
+      "id": "demo-05",
+      "kind": "freelance",
+      "origin": "Workana",
+      "portal": "Workana",
+      "company": "Sample Client E",
+      "title": "Form-to-spreadsheet automation",
+      "sent": "2026-10-09",
+      "state": "awaiting-response"
+    },
+    {
+      "id": "demo-06",
+      "kind": "job",
+      "origin": "Himalayas",
+      "portal": "Company careers site",
+      "company": "Sample Company F",
+      "title": "Junior Applied AI Developer",
+      "sent": "2026-10-13",
+      "state": "awaiting-response"
+    }
+  ],
+  "events": [
+    {
+      "id": "demo-01",
+      "date": "2026-10-05",
+      "type": "submitted"
+    },
+    {
+      "id": "demo-01",
+      "date": "2026-10-08",
+      "type": "advanced"
+    },
+    {
+      "id": "demo-02",
+      "date": "2026-10-06",
+      "type": "submitted"
+    },
+    {
+      "id": "demo-02",
+      "date": "2026-10-09",
+      "type": "advanced"
+    },
+    {
+      "id": "demo-02",
+      "date": "2026-10-10",
+      "type": "rejected"
+    },
+    {
+      "id": "demo-03",
+      "date": "2026-10-07",
+      "type": "submitted"
+    },
+    {
+      "id": "demo-04",
+      "date": "2026-10-08",
+      "type": "submitted"
+    },
+    {
+      "id": "demo-04",
+      "date": "2026-10-11",
+      "type": "accepted"
+    },
+    {
+      "id": "demo-05",
+      "date": "2026-10-09",
+      "type": "submitted"
+    },
+    {
+      "id": "demo-06",
+      "date": "2026-10-13",
+      "type": "submitted"
+    }
+  ],
+  "coverage": [
+    {
+      "platform": "LinkedIn",
+      "status": "Example: checked with results"
+    },
+    {
+      "platform": "Gupy",
+      "status": "Example: checked with results"
+    },
+    {
+      "platform": "Upwork",
+      "status": "Example: access blocked"
+    },
+    {
+      "platform": "Fiverr",
+      "status": "Example: account unconfirmed"
+    }
+  ]
+}
