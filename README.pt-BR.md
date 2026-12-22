@@ -1,7 +1,5 @@
 # Application Radar
 
-[![CI](https://github.com/nexflowdx/application-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/nexflowdx/application-radar/actions/workflows/ci.yml)
-
 [English](README.md) · **Português (Brasil)**
 
 Painel pensado para celular, para acompanhar candidaturas a vagas e propostas de freela. Ele separa avanço, recusa e falta de retorno, em vez de tratar tudo como se fosse a mesma coisa. Eu uso ele todo dia para me organizar diante dos meus processos seletivos; a demonstração pública usa **apenas dados fictícios** e não se conecta a plataformas de vagas nem a contas de e-mail.
