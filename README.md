@@ -2,7 +2,7 @@
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
-A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. The demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
+A mobile-first dashboard for tracking job applications and freelance proposals. It distinguishes progress, rejection, and silence instead of treating them as the same outcome. I use it every day to stay organized across my own selection processes; the public demo runs entirely on **fictional data** and does not connect to job boards or email accounts.
 
 ## Video demo
 
